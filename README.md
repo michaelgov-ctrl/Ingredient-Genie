@@ -8,6 +8,8 @@ The application helps reduce food waste, avoid unnecessary grocery purchases, an
 
 [TheMealDB](https://www.themealdb.com/) was used to gather seed data for the database.
 
+[![Presentation can be found here](https://img.youtube.com/vi/JKCpQ4uRYFM/0.jpg)](https://youtu.be/JKCpQ4uRYFM)
+
 ## Host your own Ingredient-Genie Instance
 
 * Navigate to the [releases page](https://github.com/TylerDoc/Ingredient-Genie/releases)
