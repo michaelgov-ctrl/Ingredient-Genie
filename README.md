@@ -1,6 +1,6 @@
 # Ingredient Genie
 
-Visit [Our Site](https://ingredient-genie.com)
+Site used to be hosted at ingredient-genie[.]com (domain was allowed to expire after project completion)
 
 Ingredient Genie is a web application for finding meals based on ingredients users already have available.
 
